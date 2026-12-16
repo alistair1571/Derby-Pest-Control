@@ -25,5 +25,5 @@ Already wired to Formspree, submissions go to alistir1571@gmail.com. If this is 
 
 ## Before going fully live
 
-- The phone number (`01332 496 0123`) is currently a Derby-style placeholder, not the real business line, swap it throughout once confirmed.
+- The business phone number (`07881 305352`) is set throughout the site (visible text, `tel:` links, schema and meta descriptions).
 - No reviews or Google Business Profile are referenced anywhere on the site, correctly, since none exist yet. Add these honestly once they're real.
